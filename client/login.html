@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign in to your EcoStore account to access your cart and place orders.">
+  <title>Login - EcoStore</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="/index.html" class="nav-brand">Eco<span>Store</span></a>
+      
+      <!-- Search Bar -->
+      <form class="nav-search-bar" id="search-form" action="/products.html">
+        <input type="text" name="search" placeholder="Search products..." required>
+        <button type="submit">Search</button>
+      </form>
+      
+      <!-- Menu Links -->
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="/index.html" class="nav-link">Home</a></li>
+        <li><a href="/products.html" class="nav-link">Products</a></li>
+        <li id="nav-cart-item">
+          <a href="/cart.html" class="nav-link cart-icon-wrapper">
+            Cart
+            <span class="cart-badge" id="cart-badge">0</span>
+          </a>
+        </li>
+        <li id="auth-placeholder">
+          <a href="/login.html" class="nav-link active">Login</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Login Form Wrapper -->
+  <main class="container" style="min-height: 60vh;">
+    <div class="form-wrapper">
+      <h2 class="form-title">Welcome Back</h2>
+      <p class="form-subtitle">Log in to check out and track your orders</p>
+      
+      <!-- Alert Message Box -->
+      <div id="login-alert" class="alert alert-danger"></div>
+
+      <!-- Form -->
+      <form id="login-form">
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="name@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="••••••••" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block" style="margin-top: 1rem;">Log In</button>
+      </form>
+
+      <div class="form-footer-text">
+        Don't have an account? <a href="/register.html">Register here</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>EcoStore</h4>
+        <p>A modern e-commerce storefront showcasing standard full-stack development practices for Node.js, Express, and MongoDB.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/products.html">All Products</a></li>
+          <li><a href="/cart.html">View Cart</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Categories</h3>
+        <ul class="footer-links">
+          <li><a href="/products.html?category=electronics">Electronics</a></li>
+          <li><a href="/products.html?category=fashion">Fashion</a></li>
+          <li><a href="/products.html?category=shoes">Shoes</a></li>
+          <li><a href="/products.html?category=accessories">Accessories</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Newsletter</h3>
+        <div class="footer-newsletter">
+          <p>Subscribe to receive sales, new arrivals, and special promotions.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+            <input type="email" placeholder="Your Email" required>
+            <button type="submit">Join</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 EcoStore. All rights reserved.</p>
+      <p>Internship Full Stack Project</p>
+    </div>
+  </footer>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop the latest gadgets, fashion apparel, footwear, and lifestyle accessories at ECommerceStore. Enjoy fast shipping and secure checkout.">
+  <title>ECommerceStore - Simple Modern Shop</title>
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="/index.html" class="nav-brand">Eco<span>Store</span></a>
+      
+      <!-- Search Bar -->
+      <form class="nav-search-bar" id="search-form" action="/products.html">
+        <input type="text" name="search" placeholder="Search products..." required>
+        <button type="submit">Search</button>
+      </form>
+      
+      <!-- Menu Links -->
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="/index.html" class="nav-link">Home</a></li>
+        <li><a href="/products.html" class="nav-link">Products</a></li>
+        <li id="nav-cart-item">
+          <a href="/cart.html" class="nav-link cart-icon-wrapper">
+            Cart
+            <span class="cart-badge" id="cart-badge">0</span>
+          </a>
+        </li>
+        <!-- Auth items will be injected dynamically by script.js -->
+        <li id="auth-placeholder">
+          <a href="/login.html" class="nav-link">Login</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1>Find the Best <span>Quality</span> Products for You</h1>
+        <p>Explore our curated collections of electronics, fashion, shoes, and accessories designed to upgrade your lifestyle. Fast delivery and clean shopping experience guaranteed.</p>
+        <div class="hero-buttons">
+          <a href="/products.html" class="btn btn-primary">Shop Collection</a>
+          <a href="#categories" class="btn btn-secondary">Browse Categories</a>
+        </div>
+      </div>
+      <!-- Hero image using a CSS design or an image -->
+      <div class="about-img">
+        <img src="/images/electronics.jpg" alt="Featured Tech Product">
+      </div>
+    </div>
+  </header>
+
+  <!-- Categories Section -->
+  <section class="container" id="categories" style="padding: 2rem 0;">
+    <h2 class="section-title">Shop By Category</h2>
+    <div class="categories-grid">
+      <div class="category-card" onclick="window.location.href='/products.html?category=electronics'">
+        <div class="category-icon">⚡</div>
+        <h3>Electronics</h3>
+        <p>Premium headphones, smartwatches, and speakers</p>
+      </div>
+      <div class="category-card" onclick="window.location.href='/products.html?category=fashion'">
+        <div class="category-icon">👕</div>
+        <h3>Fashion</h3>
+        <p>Comfortable hoodies, jackets, and summer wear</p>
+      </div>
+      <div class="category-card" onclick="window.location.href='/products.html?category=shoes'">
+        <div class="category-icon">👟</div>
+        <h3>Shoes</h3>
+        <p>Premium athletic sneakers and leather boots</p>
+      </div>
+      <div class="category-card" onclick="window.location.href='/products.html?category=accessories'">
+        <div class="category-icon">🎒</div>
+        <h3>Accessories</h3>
+        <p>Sleek bifold wallets and designer sunglasses</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products Section -->
+  <section class="container products-section">
+    <h2 class="section-title">Featured Products</h2>
+    <div class="products-grid" id="featured-products-container">
+      <!-- Loading message, will be replaced dynamically -->
+      <p style="text-align: center; grid-column: 1 / -1; color: var(--text-muted);">Loading featured products...</p>
+    </div>
+  </section>
+
+  <!-- About Store Section -->
+  <section class="about-section">
+    <div class="container about-grid">
+      <div class="about-img">
+        <img src="/images/accessories.jpg" alt="Quality Accessories">
+      </div>
+      <div class="about-content">
+        <h2>We Offer the Best Quality & Experience</h2>
+        <p>At EcoStore, we focus on delivering premium, high-quality products directly to your doorstep. We work with trusted partners to ensure that every purchase is seamless, secure, and satisfying.</p>
+        <div class="about-features">
+          <div class="about-feature-item">
+            <span class="about-feature-icon">✓</span>
+            <div>
+              <h4>Premium Quality</h4>
+              <p>All items are rigorously inspected before shipping.</p>
+            </div>
+          </div>
+          <div class="about-feature-item">
+            <span class="about-feature-icon">✓</span>
+            <div>
+              <h4>Secure Payments</h4>
+              <p>Your session and order data are stored securely.</p>
+            </div>
+          </div>
+          <div class="about-feature-item">
+            <span class="about-feature-icon">✓</span>
+            <div>
+              <h4>Easy Returns</h4>
+              <p>Friendly 30-day return policy for peace of mind.</p>
+            </div>
+          </div>
+          <div class="about-feature-item">
+            <span class="about-feature-icon">✓</span>
+            <div>
+              <h4>Fast Shipping</h4>
+              <p>Reliable logistics partners for quick deliveries.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>EcoStore</h4>
+        <p>A modern e-commerce storefront showcasing standard full-stack development practices for Node.js, Express, and MongoDB.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/products.html">All Products</a></li>
+          <li><a href="/cart.html">View Cart</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Categories</h3>
+        <ul class="footer-links">
+          <li><a href="/products.html?category=electronics">Electronics</a></li>
+          <li><a href="/products.html?category=fashion">Fashion</a></li>
+          <li><a href="/products.html?category=shoes">Shoes</a></li>
+          <li><a href="/products.html?category=accessories">Accessories</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Newsletter</h3>
+        <div class="footer-newsletter">
+          <p>Subscribe to receive sales, new arrivals, and special promotions.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+            <input type="email" placeholder="Your Email" required>
+            <button type="submit">Join</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 EcoStore. All rights reserved.</p>
+      <p>Internship Full Stack Project</p>
+    </div>
+  </footer>
+
+  <!-- Javascript -->
+  <script src="/js/script.js"></script>
+</body>
+</html>

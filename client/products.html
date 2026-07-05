@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse our catalog of high-quality products. Filter by electronics, fashion, shoes, and accessories to find exactly what you need.">
+  <title>Products Catalog - EcoStore</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="/index.html" class="nav-brand">Eco<span>Store</span></a>
+      
+      <!-- Search Bar -->
+      <form class="nav-search-bar" id="search-form" action="/products.html">
+        <input type="text" name="search" id="search-input" placeholder="Search products..." required>
+        <button type="submit">Search</button>
+      </form>
+      
+      <!-- Menu Links -->
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="/index.html" class="nav-link">Home</a></li>
+        <li><a href="/products.html" class="nav-link active">Products</a></li>
+        <li id="nav-cart-item">
+          <a href="/cart.html" class="nav-link cart-icon-wrapper">
+            Cart
+            <span class="cart-badge" id="cart-badge">0</span>
+          </a>
+        </li>
+        <li id="auth-placeholder">
+          <a href="/login.html" class="nav-link">Login</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Filter & Categories Header -->
+  <header class="page-header">
+    <div class="container page-header-flex">
+      <div>
+        <h1 id="page-title" style="font-size: 1.8rem; font-weight: 700;">All Products</h1>
+        <p id="search-results-text" style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.2rem; display: none;">Showing search results for "<span></span>"</p>
+      </div>
+      
+      <!-- Category Filters -->
+      <div class="filter-group" id="category-filters">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="electronics">Electronics</button>
+        <button class="filter-btn" data-category="fashion">Fashion</button>
+        <button class="filter-btn" data-category="shoes">Shoes</button>
+        <button class="filter-btn" data-category="accessories">Accessories</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Product Listing Grid -->
+  <main class="container products-section" style="min-height: 50vh;">
+    <div class="products-grid" id="products-catalog-container">
+      <p style="text-align: center; grid-column: 1 / -1; color: var(--text-muted);">Loading products catalog...</p>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>EcoStore</h4>
+        <p>A modern e-commerce storefront showcasing standard full-stack development practices for Node.js, Express, and MongoDB.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/products.html">All Products</a></li>
+          <li><a href="/cart.html">View Cart</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Categories</h3>
+        <ul class="footer-links">
+          <li><a href="/products.html?category=electronics">Electronics</a></li>
+          <li><a href="/products.html?category=fashion">Fashion</a></li>
+          <li><a href="/products.html?category=shoes">Shoes</a></li>
+          <li><a href="/products.html?category=accessories">Accessories</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Newsletter</h3>
+        <div class="footer-newsletter">
+          <p>Subscribe to receive sales, new arrivals, and special promotions.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+            <input type="email" placeholder="Your Email" required>
+            <button type="submit">Join</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 EcoStore. All rights reserved.</p>
+      <p>Internship Full Stack Project</p>
+    </div>
+  </footer>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>
